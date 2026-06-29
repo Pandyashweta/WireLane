@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+.antigravity/
+.agents/
+scratch/
+implementation_plan.md
+walkthrough.md
+task.md
